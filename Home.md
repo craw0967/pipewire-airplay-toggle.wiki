@@ -15,8 +15,7 @@ This wiki is currently a draft.  When it is complete it will provide information
 The [README](https://github.com/craw0967/pipewire-airplay-toggle/blob/main/README.md) page provides an overview of the extension, including its purpose, key features, and how to get started.
 
 ## Version History
-
-The version history page lists all the releases, along with release notes for each version. It also includes links to the corresponding GitHub release pages for more detailed information.
+The [version history page](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Version-History) lists all the releases, along with release notes for each version. It also includes links to the corresponding GitHub release pages for more detailed information.
 
 ## Future Enhancements
 
