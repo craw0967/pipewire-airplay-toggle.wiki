@@ -1,6 +1,6 @@
 # Welcome to the PipeWire AirPlay Toggle Extension Wiki!
 
-This wiki is currently a draft.  When it is complete it will provide information and resources for users and developers of the PipeWire AirPlay Toggle extension for GNOME Shell.
+This wiki provides information and resources for users and developers of the PipeWire AirPlay Toggle extension for GNOME Shell.
 
 ## Table of Contents
 
