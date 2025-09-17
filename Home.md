@@ -19,7 +19,7 @@ The [version history page](https://github.com/craw0967/pipewire-airplay-toggle/w
 
 ## Future Enhancements
 
-The future enhancements page tracks ideas for future enhancements. It includes a table to document each idea and the status (e.g., "in progress", "planned", "rejected", etc.).
+The [future enhancements page](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Future-Enhancements) tracks ideas for future enhancements. It includes a table to document each idea and the status (e.g., "in progress", "planned", "rejected", etc.).
 
 ## Installation Guide
 
