@@ -1,5 +1,3 @@
-# Future Enhancements
-
 This page documents feature ideas, enhancements, and bug fixes for the PipeWire AirPlay Toggle extension.
 
 ## Table of Ideas
@@ -12,12 +10,6 @@ This page documents feature ideas, enhancements, and bug fixes for the PipeWire 
 
 ## Improve Repository Documentation and the README File
 
-### Description
-
 ## Add Support for Multiple AirPlay Devices
 
-### Description
-
 ## Add support for PulseAudio
-
-### Description
