@@ -1,4 +1,3 @@
-# To Install
 ## Recommended Method:
 
 [Install via the official Gnome Extensions website](https://extensions.gnome.org/extension/7652/pipewire-airplay-toggle/)
