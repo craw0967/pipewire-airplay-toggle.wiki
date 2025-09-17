@@ -11,3 +11,7 @@
     - Ensure the `package_extension.sh` script is up to date
     - Run the script
     - Validate package contents are correct
+
+## References
+- [GNOME Extensions Developer Guide](https://gjs.guide/extensions/development/creating.html)
+- [PipeWire Documentation](https://docs.pipewire.org/index.html)
