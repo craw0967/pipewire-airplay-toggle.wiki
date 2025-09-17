@@ -23,11 +23,11 @@ The [future enhancements page](https://github.com/craw0967/pipewire-airplay-togg
 
 ## Installation Guide
 
-The installation guide provides step-by-step instructions on how to install and set up the extension. It includes information about dependencies, configuration settings, and any other relevant details.
+The [installation guide](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Installation-Guide) provides step-by-step instructions on how to install and set up the extension. It includes information about dependencies, configuration settings, and any other relevant details.
 
 ## Usage Guide
 
-The usage guide provides a detailed guide on how to use the extension. It includes examples, screenshots, and explanations of key features and functionalities.
+The [usage guide](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Usage-Guide) provides a detailed guide on how to use the extension. It includes examples, screenshots, and explanations of key features and functionalities.
 
 ## License
 
