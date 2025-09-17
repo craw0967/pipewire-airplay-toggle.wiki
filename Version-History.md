@@ -7,15 +7,17 @@ Please review the [Future Enhancements](#) page before requesting new features, 
 - In Development
 ### Status Reason
 - Work is ongoing.
-### Release Notes (Only includes completed updates)
+### Release Notes
+#### Completed
 - Refactored code to make it more modular and maintainable
   - Broke each class out into its own JS file
   - Created a utils.js file to store reusable utility functions
   - Cleaned up code and added full JSDoc comments
 - Added support for localization translations
-- Improved repository documentation and the README file
 - Wrote a packaging script to ensure extension is properly packaged for all supported GNOME versions before uploading
   - This helps ensure that all required files are included and that the extension is not rejected in code review for packaging issues.
+#### In Progress
+- Improved repository documentation and the README file
 
 ## Version 6
 ### Status
