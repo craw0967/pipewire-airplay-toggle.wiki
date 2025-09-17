@@ -9,7 +9,7 @@ This wiki provides information and resources for users and developers of the Pip
 - [Future Enhancements](#future-enhancements)
 - [Installation Guide](#installation-guide)
 - [Usage Guide](#usage-guide)
-- [Developer Guide[(#developer-guide)
+- [Developer Guide](#developer-guide)
 - [License](#license)
 
 ## README
