@@ -9,6 +9,7 @@ This wiki provides information and resources for users and developers of the Pip
 - [Future Enhancements](#future-enhancements)
 - [Installation Guide](#installation-guide)
 - [Usage Guide](#usage-guide)
+- [Developer Guide[(#developer-guide)
 - [License](#license)
 
 ## README
@@ -28,6 +29,10 @@ The [installation guide](https://github.com/craw0967/pipewire-airplay-toggle/wik
 ## Usage Guide
 
 The [usage guide](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Usage-Guide) provides a detailed guide on how to use the extension. It includes examples, screenshots, and explanations of key features and functionalities.
+
+## Developer Guide
+
+The [developer guide](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Developer-Guide) is primarily a central location for me to document reminders, tips, and preferred practices for my future self. Anyone looking to contribute to, or fork, this extension may wish to review the details found on the page.
 
 ## License
 
