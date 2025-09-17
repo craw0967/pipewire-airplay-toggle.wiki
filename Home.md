@@ -32,7 +32,7 @@ The [usage guide](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Usage
 
 ## Developer Guide
 
-The [developer guide](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Developer-Guide) is primarily a central location for me to document reminders, tips, and preferred practices for my future self. Anyone looking to contribute to, or fork, this extension may wish to review the details found on the page.
+The [developer guide](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Developer-Guide) is primarily a central location for me to document reminders, tips, and preferred practices for my future self. Anyone looking to contribute to, or fork this extension may wish to review the details found on this page.
 
 ## License
 
