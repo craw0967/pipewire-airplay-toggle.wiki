@@ -17,11 +17,11 @@ PulseAudio support is being added in Version 7 (corresponding with the version n
 - RAOP Discover Module [module-raop-discover] (Commonly installed via a pulseaudio-zeroconf or pulseaudio-module-raop package. Check your distribution's package manager)
 - RTP Modules [module-rtp-send, module-rtp-recv] (Commonly installed via a pulseaudio-rtp package. May also be included in your distribution's pulseaudio-zeroconf package. If the extension appears to be working but known available AirPlay speakers are not visible, this is probably missing.)
 
-## Recommended Installation Method:
+## Recommended Installation Method
 
 [Install via the official GNOME Extensions website](https://extensions.gnome.org/extension/7652/pipewire-airplay-toggle/)
 
-## Manual Installation:
+## Manual Installation
 
 From the gnome-extensions tool man pages, these methods are mainly intended for testing, not as a replacement for the extension website. As extensions have privileged access to the user's session, it is advised to never load extensions from untrusted sources without carefully reviewing their content.
 
