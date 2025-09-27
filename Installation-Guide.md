@@ -1,6 +1,6 @@
 ## Dependencies
 ### PipeWire (Recommended)
-PipeWire is supported by all versions of this extension. GNOME generally provides a cleaner UI experience when using PipeWire over PulseAudio. As PulseAudio support is added, the intention is to have feature parity wherever possible, however future versions of this extension may leverage PipeWire only features for some enhancements.
+PipeWire is supported by all versions of this extension. GNOME generally provides a cleaner UI experience when using PipeWire over PulseAudio. Future versions of this extension may also leverage PipeWire only features for some enhancements.
 
 **Required Software**
 - PipeWire
