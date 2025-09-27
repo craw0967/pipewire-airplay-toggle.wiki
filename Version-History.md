@@ -23,6 +23,7 @@ Please review the [Future Enhancements](#) page before requesting new features, 
 
 #### In Progress
 - Improved repository documentation and the README file
+- Support added for PulseAudio
 
 ## Version 6
 
