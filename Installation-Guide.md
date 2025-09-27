@@ -5,8 +5,8 @@ PipeWire is supported by all versions of this extension. GNOME generally provide
 **Required Software**
 - PipeWire
 - Avahi
-- RAOP Discover Module [module-raop-discover](Commonly installed via a pipewire-zeroconf package. Check your distribution's package manager)
-- RTP Modules [module-rtp-send, module-rtp-recv](Commonly installed via a pipewire-zeroconf package. Check your distribution's package manager)
+- RAOP Discover Module [module-raop-discover] (Commonly installed via a pipewire-zeroconf package. Check your distribution's package manager)
+- RTP Modules [module-rtp-send, module-rtp-recv] (Commonly installed via a pipewire-zeroconf package. Check your distribution's package manager)
 
 ### PulseAudio (Alternative - Supported in Versions 7 and later)
 PulseAudio support is being added in Version 7 (corresponding with the version numbers on the GNOME Extensions website). While the intention is to have feature parity with PipeWire for as long as possible, the experience will be unavoidably different from the PipeWire experience in some ways.
@@ -14,10 +14,10 @@ PulseAudio support is being added in Version 7 (corresponding with the version n
 **Required Software**
 - PulseAudio
 - Avahi
-- RAOP Discover Module [module-raop-discover](Commonly installed via a pulseaudio-zeroconf or pulseaudio-module-raop package. Check your distribution's package manager)
-- RTP Modules [module-rtp-send, module-rtp-recv](Commonly installed via a pulseaudio-rtp package. May also be included in your distribution's pulseaudio-zeroconf package. If the extension appears to be working but known available AirPlay speakers are not visible, this is probably missing.)
+- RAOP Discover Module [module-raop-discover] (Commonly installed via a pulseaudio-zeroconf or pulseaudio-module-raop package. Check your distribution's package manager)
+- RTP Modules [module-rtp-send, module-rtp-recv] (Commonly installed via a pulseaudio-rtp package. May also be included in your distribution's pulseaudio-zeroconf package. If the extension appears to be working but known available AirPlay speakers are not visible, this is probably missing.)
 
-## Recommended Method:
+## Recommended Installation Method:
 
 [Install via the official GNOME Extensions website](https://extensions.gnome.org/extension/7652/pipewire-airplay-toggle/)
 
