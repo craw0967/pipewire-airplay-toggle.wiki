@@ -1,6 +1,6 @@
 This page lists all the releases of the PipeWire AirPlay Toggle extension, as they correspond with the official GNOME Extensions website, along with release notes for each version.
 
-Please review the [Future Enhancements](#) page before requesting new features, as they may already be planned, requested, or previously rejected.
+Please review the [Future Enhancements](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Future-Enhancements) page before requesting new features, as they may already be planned, requested, or previously rejected.
 
 ## Version 7
 
