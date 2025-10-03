@@ -11,8 +11,6 @@ Please review the [Future Enhancements](#) page before requesting new features, 
 - Waiting to be submitted to, and approved by, https://extensions.gnome.org/
 
 ### Release Notes
-
-#### Completed
 - Refactored code to make it more modular and maintainable
   - Broke each class out into its own JS file
   - Created a utils.js file to store reusable utility functions
