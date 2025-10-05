@@ -1,1 +1,36 @@
-# Placeholder
+## Installation and Dependencies
+
+Before using this extension, make sure you have installed it and the required dependencies. You can find installation instructions and a list of dependencies in the [Installation Guide](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Installation-Guide)
+
+## Setup and Settings
+
+To set up and configure the extension, open the extension preferences, either via the GNOME Extensions app or the terminal
+```sh
+gnome-extensions prefs pipewire-airplay-toggle@craw0967.github.com
+```
+Once open, review and configure the settings.
+
+### Appearance
+#### Indicator Icon
+This setting allows you to customize the look of the extension by choosing one of five different icons to display on the Quick Settings button, and if enabled, the Panel indicator.
+
+#### Show Indicator
+Toggling this setting on will show an indicator icon in the GNOME Panel (top bar) when the RAOP Module has been enabled and AirPlay speakers are visible. Toggling it off will make it so that the icon is always hidden.  You can still check the toggle button in the Quick Settings menu to visibly confirm if the extension is on or off.
+
+### PulseAudio Settings (Only Visible if Using PulseAudio)
+#### Remove Duplicate Speakers
+This feature is only necessary when using PulseAudio, and so it's hidden from PipeWire users. When using PulseAudio, users may see duplicate outputs for their AirPlay speakers. This is because of the way PulseAudio handles updates from Avahi during the auto-discovery process. Avahi may present each speaker multiple times, usually once for IPv4 networking and once for IPv6, and PulseAudio displays them all.
+
+Enabling this feature requests the extension to automatically remove duplicate outputs after being turned on. Please note, the only logic is to remove the duplicates, it does not try to maintain a consistent set of outputs. This may mean that sometimes you will see the IPv4 connection for a speaker while at other times you may see the IPv6 connection.
+
+Some alternatives can be to use PipeWire, disable IPv6 networking, or to disable IPv6 in Avahi.
+
+### Developer
+#### Enable Debug Statements
+This setting allows users to enable and disable logging the majority of error, warning, and info messages coming from the extension to system logs. Off by default, a working installation should not be presenting errors. Useful to diagnose bugs and possibly issues with extension dependencies.
+
+## Using the Extension
+To Do
+
+## Troubleshooting
+To Do
