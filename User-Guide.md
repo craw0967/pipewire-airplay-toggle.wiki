@@ -33,4 +33,6 @@ This setting allows users to enable and disable logging the majority of error, w
 To Do
 
 ## Troubleshooting
-To Do
+- The extension shows on, but no speakers are visible.
+  - Confirm you're connected to the same network as your speakers.
+  - Ensure all dependencies are installed. Common issues are that Avahi or the RTP modules are not installed.
