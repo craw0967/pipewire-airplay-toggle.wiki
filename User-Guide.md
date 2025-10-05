@@ -30,9 +30,23 @@ Some alternatives can be to use PipeWire, disable IPv6 networking, or to disable
 This setting allows users to enable and disable logging the majority of error, warning, and info messages coming from the extension to system logs. Off by default, a working installation should not be presenting errors. Useful to diagnose bugs and possibly issues with extension dependencies.
 
 ## Using the Extension
-To Do
+Using this extension is as easy as opening the GNOME Quick Settings menu in the upper right corner of your screen and clicking the 'AirPlay Speakers' button. If the button is not visible, confirm the extension is installed and enabled by opening the GNOME Extensions app.
+
+Alternatively, you can enable the installed extension via the terminal with the following command:
+```sh
+gnome-extensions enable pipewire-airplay-toggle@craw0967.github.com
+```
+Once the button has been clicked to 'on', your AirPlay speakers should appear in the audio output menu in your Quick Settings. Select the speaker you would like to stream audio to just like any other audio output. Clicking the button to 'off' will disable the 'module-raop-discover' module, removing the speakers from your list of audio outputs.
+
+<div align="center">
+  
+Toggled On | Toggled Off
+:-------------------------:|:-------------------------:
+<img src="https://github.com/craw0967/pipewire-airplay-toggle/blob/main/screenshot-enabled.png" align="top" title="'AirPlay® Speakers' Quick Settings Toggle - Enabled" alt="'AirPlay® Speakers' Quick Settings Toggle - Enabled"/>  |  <img src="https://github.com/craw0967/pipewire-airplay-toggle/blob/main/screenshot-disabled.png" align="top" title="'AirPlay® Speakers' Quick Settings Toggle - Disabled" alt="'AirPlay® Speakers' Quick Settings Toggle - Disabled"/>
+
+</div>
 
 ## Troubleshooting
 - The extension shows on, but no speakers are visible.
   - Confirm you're connected to the same network as your speakers.
-  - Ensure all dependencies are installed. Common issues are that Avahi or the RTP modules are not installed.
+  - Ensure all dependencies are installed. Common reasons include Avahi and/or the RTP modules not being installed.
