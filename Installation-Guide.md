@@ -27,13 +27,13 @@ From the gnome-extensions tool man pages, these methods are mainly intended for 
 
 If you would like to install extensions from the Gnome Extension website without installing via a web browser, I do have a script that automates the process [here](https://github.com/craw0967/gnome-extension-install-script). Please carefully review the script and instructions before using it, as it is provided entirely without support, guarantees, or warranty.
 
-### Option 1: Using the `package_extension.sh` Script and Gnome-Extensions Tool
+### Option 1: Using the `extension_scripts.sh` Script and Gnome-Extensions Tool
 
 1. Clone the repository and navigate to its root directory in the terminal.
-2. Make the `package_extension.sh` script executable and run it:
+2. Make the `extension_scripts.sh` script executable and run it with the 'package-extension' option:
 ```bash
-chmod +x package_extension.sh
-./package_extension.sh
+chmod +x extension_scripts.sh
+./extension_scripts.sh package-extension
 ```
 3. Install the extension using the gnome-extension CLI application. The --force argument force installs the extension, even if another version has already been installed.
 ```bash
