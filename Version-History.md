@@ -91,7 +91,7 @@ Please review the [Future Enhancements](https://github.com/craw0967/pipewire-air
 ### In Development
 The release is currently in development.
 
-## Pending Release
+### Pending Release
 The release has completed development work and is currently being packaged and review for approval.
 
 ### Active
