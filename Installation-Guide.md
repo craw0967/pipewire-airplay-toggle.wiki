@@ -8,8 +8,8 @@ PipeWire is supported by all versions of this extension. PipeWire generally prov
 - RAOP Discover Module [module-raop-discover] (Commonly installed via a pipewire-zeroconf package. Check your distribution's package manager)
 - RTP Modules [module-rtp-send, module-rtp-recv] (Commonly installed via a pipewire-zeroconf package. Check your distribution's package manager)
 
-### PulseAudio (Alternative - Supported in Versions 7 and later)
-PulseAudio support is being added in Version 7 (corresponding with the version numbers on the GNOME Extensions website). While the intention is to have feature parity with PipeWire for as long as possible, the experience will be unavoidably different from the PipeWire experience in some ways.
+### PulseAudio (Alternative - Supported in Versions 8 and later)
+PulseAudio support is being added in Version 8 (corresponding with the version numbers on the GNOME Extensions website). While the intention is to have feature parity with PipeWire for as long as possible, the experience will be unavoidably different from the PipeWire experience in some ways.
 
 **Required Software**
 - PulseAudio
