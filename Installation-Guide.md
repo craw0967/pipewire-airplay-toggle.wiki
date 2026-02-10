@@ -5,10 +5,10 @@ PipeWire is supported by all versions of this extension. PipeWire generally prov
 **Required Software**
 - PipeWire
 - Avahi
-- RAOP Discover Module [module-raop-discover] (Commonly installed via a pipewire-zeroconf package. Check your distribution's package manager)
-  - On Fedora 42+ the module is installed via the pipewire-confi-raop package by default.
+- RAOP Discover Module [module-raop-discover] (Commonly installed via a `pipewire-zeroconf` package. Check your distribution's package manager)
+  - On Fedora 42+ the module is installed via the `pipewire-config-raop` package by default.
   - See [User Guide | Troubleshooting](https://github.com/craw0967/pipewire-airplay-toggle/wiki/User-Guide#troubleshooting) for possible conflicts and resolution
-- RTP Modules [module-rtp-send, module-rtp-recv] (Commonly installed via a pipewire-zeroconf package. Check your distribution's package manager)
+- RTP Modules [module-rtp-send, module-rtp-recv] (Commonly installed via a `pipewire-zeroconf` package. Check your distribution's package manager)
 
 ### PulseAudio (Alternative - Supported in Versions 8 and later)
 PulseAudio support is being added in Version 8 (corresponding with the version numbers on the GNOME Extensions website). While the intention is to have feature parity with PipeWire for as long as possible, the experience will be unavoidably different from the PipeWire experience in some ways.
@@ -16,8 +16,8 @@ PulseAudio support is being added in Version 8 (corresponding with the version n
 **Required Software**
 - PulseAudio
 - Avahi
-- RAOP Discover Module [module-raop-discover] (Commonly installed via a pulseaudio-zeroconf or pulseaudio-module-raop package. Check your distribution's package manager)
-- RTP Modules [module-rtp-send, module-rtp-recv] (Commonly installed via a pulseaudio-rtp package. May also be included in your distribution's pulseaudio-zeroconf package. If the extension appears to be working but known available AirPlay speakers are not visible, this is probably missing.)
+- RAOP Discover Module [module-raop-discover] (Commonly installed via a `pulseaudio-zeroconf` or `pulseaudio-module-raop` package. Check your distribution's package manager)
+- RTP Modules [module-rtp-send, module-rtp-recv] (Commonly installed via a `pulseaudio-rtp` package. May also be included in your distribution's `pulseaudio-zeroconf` package. If the extension appears to be working but known available AirPlay speakers are not visible, this is probably missing.)
 
 ## Recommended Installation Method
 
