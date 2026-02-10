@@ -6,6 +6,8 @@ PipeWire is supported by all versions of this extension. PipeWire generally prov
 - PipeWire
 - Avahi
 - RAOP Discover Module [module-raop-discover] (Commonly installed via a pipewire-zeroconf package. Check your distribution's package manager)
+  - On Fedora 42+ the module is installed via the pipewire-confi-raop package by default.
+  - See [User Guide | Troubleshooting](https://github.com/craw0967/pipewire-airplay-toggle/wiki/User-Guide#troubleshooting) for possible conflicts and resolution
 - RTP Modules [module-rtp-send, module-rtp-recv] (Commonly installed via a pipewire-zeroconf package. Check your distribution's package manager)
 
 ### PulseAudio (Alternative - Supported in Versions 8 and later)
