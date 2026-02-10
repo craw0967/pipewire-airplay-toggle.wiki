@@ -2,6 +2,21 @@ This page lists all the releases of the PipeWire AirPlay Toggle extension, as th
 
 Please review the [Future Enhancements](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Future-Enhancements) page before requesting new features, as they may already be planned, requested, or previously rejected.
 
+## Version 9
+
+### Status
+- [Pending Release](#pending-release)
+
+### Release Notes
+- Fixed bug where extension would not properly enable/disable the RAOP module when using a non-english localization
+- Fixed bug where extension would sometimes not properly enable/disable the RAOP module if another module was loaded
+- Added state management components and features
+  - Implemented for maintainability, future enhancements, and better cleanup management
+  - Create State singleton with data functions
+  - Created mixins to extend the State class to provide for management and cleanup of signals, processes, and settings.
+- More code cleanup and simplification
+- Updated JSDoc comments with changes and better syntax
+
 ## Version 8
 
 ### Status
