@@ -50,3 +50,9 @@ Toggled On | Toggled Off
 - The extension shows on, but no speakers are visible.
   - Confirm you're connected to the same network as your speakers.
   - Ensure all dependencies are installed. Common reasons include Avahi and/or the RTP modules not being installed.
+- The extension is enabled, but it is not able to enable/disable Airplay speakers and the speakers always show available.
+  - Check the `/usr/share/pipewire/pipewire.conf.d/` and `~/.config/pipewire/pipewire.conf.d/` to confirm that a configuration is not enabled that turns on the RAOP module (AirPlay) upon login.
+    - **Note:** Fedora versions 42 and up come with the [pipewire-config-raop](https://packages.fedoraproject.org/pkgs/pipewire/pipewire-config-raop/) package installed, but disabled, by default.
+    - If you manually install the 'pipewire-config-raop' package, a config file will be added to the `/usr/share/pipewire/pipewire.conf.d/` directory. Example: `/usr/share/pipewire/pipewire.conf.d/50-raop.conf`
+  - If such a configuration exists, it will automatically enable Airplay any time a user logs in and that configuration will override any changes this extension attempts to make.
+  - To disable the installed configuration, remove the config file, or move the config file to the `pipewire.confi.avail` directory - `sudo mv /usr/share/pipewire/pipewire.conf.d/50-raop.conf /usr/share/pipewire/pipewire.conf.avail/50-raop.conf` or `sudo mv ~/.config/pipewire/pipewire.conf.d/50-raop.conf ~/.config/pipewire/pipewire.conf.avail/50-raop.conf`
