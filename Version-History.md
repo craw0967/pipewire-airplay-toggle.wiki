@@ -2,7 +2,7 @@ This page lists all the releases of the PipeWire AirPlay Toggle extension, as th
 
 Please review the [Future Enhancements](https://github.com/craw0967/pipewire-airplay-toggle/wiki/Future-Enhancements) page before requesting new features, as they may already be planned, requested, or previously rejected.
 
-## Version 10
+## Version 11
 
 ### Status
 - [Pending Release](#pending-release)
@@ -15,6 +15,14 @@ Please review the [Future Enhancements](https://github.com/craw0967/pipewire-air
   - Created mixins to extend the State class to provide for management and cleanup of signals, processes, and settings.
 - More code cleanup and simplification
 - Updated JSDoc comments with changes and better syntax
+
+## Version 10
+
+### Status
+- [Rejected](#rejected)
+
+### Status Reason
+- State management object was not fully destroyed when extension disabled
 
 ## Version 9
 
